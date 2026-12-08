@@ -5,6 +5,13 @@ pod adresem **192.168.50.132**.
 
 ## Instalacja
 
+Nic nie instaluje się na telewizorze. Narzędzie działa na komputerze w tej samej
+sieci lokalnej i rozmawia z TV po LAN — bez trybu developerskiego webOS.
+Na telewizorze zatwierdzasz tylko raz prośbę o parowanie.
+
+**Wymagany Python 3.12 lub nowszy** (`aiowebostv` 2.x nie działa na starszych).
+Sprawdź: `python3 --version` / `py --version`.
+
 **Linux / macOS** — `.venv` jest już gotowe w tym katalogu:
 
 ```bash

@@ -1,1 +1,3 @@
+# wymaga Pythona 3.12+
+
 aiowebostv>=2.0.1
